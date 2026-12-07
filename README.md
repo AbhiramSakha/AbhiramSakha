@@ -4,7 +4,7 @@
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?size=26&duration=3000&pause=500&color=36BCF7&center=true&vCenter=true&width=800&lines=AI+Powered+Backend+Developer;Machine+Learning+Enthusiast;Building+Scalable+REST+APIs;Turning+Complex+Logic+Into+Real+World+Apps+🚀" />
 </p>
----
+
 <!--![]<p align="center">
   <img src="https://media.giphy.com/media/ZVik7pBtu9dNS/giphy.gif" width="320"/>
 </p>
@@ -28,8 +28,8 @@
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=2500&pause=800&color=00F7FF&center=true&vCenter=true&width=700&lines=Thinking+About+Next+Big+Project+💡;Designing+Scalable+Backend+Systems+⚡;AI+%2B+Development+%2B+Creativity+🚀;Debugging+Life+One+Line+At+A+Time+💻" />
 </p>
----
-##** About Me**
+
+## About Me
 
 Computer Science and Engineering student (B.Tech, graduating 2026) specializing in backend engineering, applied machine learning, and data analytics. I build AI-powered web applications, scalable REST APIs, and recommendation systems, turning complex backend logic into clean, reliable, real-world applications.
 
