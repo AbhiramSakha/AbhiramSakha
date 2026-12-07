@@ -29,7 +29,7 @@
   <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=2500&pause=800&color=00F7FF&center=true&vCenter=true&width=700&lines=Thinking+About+Next+Big+Project+💡;Designing+Scalable+Backend+Systems+⚡;AI+%2B+Development+%2B+Creativity+🚀;Debugging+Life+One+Line+At+A+Time+💻" />
 </p>
 ---
-## About Me
+##** About Me**
 
 Computer Science and Engineering student (B.Tech, graduating 2026) specializing in backend engineering, applied machine learning, and data analytics. I build AI-powered web applications, scalable REST APIs, and recommendation systems, turning complex backend logic into clean, reliable, real-world applications.
 
