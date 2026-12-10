@@ -110,8 +110,8 @@ Computer Science and Engineering student (B.Tech, graduating 2026) specializing 
 <!--![](https://streak-stats.demolab.com?user=AbhiramSakha&theme=tokyonight&hide_border=false)-->
 <!--![](https://github-readme-streak-stats.herokuapp.com/?user=AbhiramSakha&theme=tokyonight&hide_border=false)-->
 <!--![](https://streak-stats.demolab.com/?user=Abhiramsakha&theme=dark&hide_border=true&background=0D1117&ring=34d399&fire=34d399&currStreakLabel=34d399&sideNums=34d399&currStreakNum=34d399&dates=9ca3af&cache_seconds=0&t=${timestamp})-->
-<!--![](https://streak-stats.demolab.com/?user=AbhiramSakha&theme=tokyonight&hide_border=false&background=0D1117&ring=34d399&fire=34d399&currStreakLabel=34d399&sideNums=34d399&currStreakNum=34d399&dates=9ca3af&cache_seconds=0&t=${timestamp})-->
-![GitHub Streak](https://streak-stats.demolab.com/?user=AbhiramSakha&theme=tokyonight&hide_border=false&background=0D1117&ring=34d399&fire=34d399)
+![](https://streak-stats.demolab.com/?user=AbhiramSakha&theme=tokyonight&hide_border=false&background=0D1117&ring=34d399&fire=34d399&currStreakLabel=34d399&sideNums=34d399&currStreakNum=34d399&dates=9ca3af&cache_seconds=0&t=${timestamp})
+<!--![GitHub Streak](https://streak-stats.demolab.com/?user=AbhiramSakha&theme=tokyonight&hide_border=false&background=0D1117&ring=34d399&fire=34d399)-->
 <!--![](https://streak-stats.demolab.com/?user=AbhiramSakha&theme=dark&hide_border=true&background=0D1117&ring=34d399&fire=34d399&currStreakLabel=34d399&sideNums=34d399&currStreakNum=34d399&dates=9ca3af&cache_seconds=1800&t=${Date.now()})-->
 
 <!--Prodile Summary-->
